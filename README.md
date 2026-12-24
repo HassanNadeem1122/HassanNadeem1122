@@ -13,7 +13,3 @@ Four modules of a Rails CRM, rewritten in Python with FastAPI. My first version 
 ### [meshare](https://github.com/HassanNadeem1122/meshare)
 
 Share a file from your browser. Everyone who downloads it helps serve it to the next person. [Try it](https://meshare.meshareapp.workers.dev).
-
-I build with Claude Code and check the work with tests.
-
-If you have an old app that needs moving, email me at [hassannadeem0103@gmail.com](mailto:hassannadeem0103@gmail.com).
