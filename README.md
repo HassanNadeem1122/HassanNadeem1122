@@ -20,12 +20,12 @@ Hi, I'm Hassan. I like to code and make things I find interesting.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <picture><source media="(prefers-reduced-motion: reduce)" srcset="art/scribe-still.png"><img src="art/scribe.gif" alt="A database saves 73 things, the power goes out, and all 73 are there when it comes back. That was done 10,000 times and nothing was lost." width="100%"></picture>
-      <p><b>scribe</b><br>A database I'm writing in Rust. I cut the power on it 10,000 times, on a virtual disk, and it kept everything it had saved. Not public yet.</p>
+      <picture><source media="(prefers-reduced-motion: reduce)" srcset="art/scribe-still.png"><img src="art/scribe.gif" alt="A shop saves six orders. Someone pulls the plug and the screen goes black. When the power is back, all six orders are still there." width="100%"></picture>
+      <p><b>scribe</b><br>A database I'm writing in Rust. I pulled the plug on it 10,000 times, on a virtual disk, and it never lost anything it had saved. Not public yet.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/HassanNadeem1122/meshare"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/meshare-still.png"><img src="art/meshare.gif" alt="A file goes from you to a friend. You close the tab, and the friend passes it on to someone else." width="100%"></picture></a>
-      <p><a href="https://github.com/HassanNadeem1122/meshare"><b>meshare</b></a><br>Sends a file from your browser to someone else's. They can pass it on, so you can close the tab. <a href="https://meshare.meshareapp.workers.dev">Try it</a>.</p>
+      <a href="https://github.com/HassanNadeem1122/meshare"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/meshare-still.png"><img src="art/meshare.gif" alt="You send a picture of an owl to two friends and close your tab. They pass it on to four more people." width="100%"></picture></a>
+      <p><a href="https://github.com/HassanNadeem1122/meshare"><b>meshare</b></a><br>Sends a file straight from your browser to your friends. They pass it on, so you can close the tab. <a href="https://meshare.meshareapp.workers.dev">Try it</a>.</p>
     </td>
   </tr>
 </table>
