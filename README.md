@@ -20,12 +20,12 @@ Hi, I'm Hassan. I like to code and make things I find interesting.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <picture><source media="(prefers-reduced-motion: reduce)" srcset="art/scribe-still.png"><img src="art/scribe.gif" alt="A shop saves six orders. Someone pulls the plug and the screen goes black. When the power is back, all six orders are still there." width="100%"></picture>
-      <p><b>scribe</b><br>A database I'm writing in Rust. I pulled the plug on it 10,000 times, on a virtual disk, and it never lost anything it had saved. Not public yet.</p>
+      <picture><source media="(prefers-reduced-motion: reduce)" srcset="art/scribe-still.png"><img src="art/scribe.gif" alt="Payments move between twelve accounts, 17,000 of them in one second. The power goes out and the screen goes black. When it is back every cent is there and the total is still $1,000,000.00." width="100%"></picture>
+      <p><b>scribe</b><br>A database for payments, written in Rust. It does about 17,000 a second on my laptop, and each one is on disk before it answers. I cut its power 10,000 times on a virtual disk and it lost nothing it had saved. It's one 1.9 MB file and can copy your data from eight other databases. Not public yet.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/HassanNadeem1122/meshare"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/meshare-still.png"><img src="art/meshare.gif" alt="You send a picture of an owl to two friends and close your tab. They pass it on to four more people." width="100%"></picture></a>
-      <p><a href="https://github.com/HassanNadeem1122/meshare"><b>meshare</b></a><br>Sends a file straight from your browser to your friends. They pass it on, so you can close the tab. <a href="https://meshare.meshareapp.workers.dev">Try it</a>.</p>
+      <a href="https://github.com/HassanNadeem1122/meshare"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/meshare-still.png"><img src="art/meshare.gif" alt="You send a file to four friends and close your tab. They pass it on without you until 40 people have it, and no server has a copy." width="100%"></picture></a>
+      <p><a href="https://github.com/HassanNadeem1122/meshare"><b>meshare</b></a><br>Send a file to one friend and close the tab. The people who get it pass it on, so it keeps spreading without you, and no server keeps a copy. It works for small websites and games too. <a href="https://meshare.meshareapp.workers.dev">Try it</a>.</p>
     </td>
   </tr>
 </table>
