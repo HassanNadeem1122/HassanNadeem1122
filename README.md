@@ -5,7 +5,7 @@
   <img src="art/profile-light.gif" alt="I like to code, sometimes." width="100%">
 </picture>
 
-Hi, I'm Hassan. Mostly I take old code and move it onto something newer. Sometimes I make my own thing instead. The longer stories are on [my site](https://scribemigrations.pages.dev/work).
+Hi, I'm Hassan. I like to code and make things I find interesting.
 
 <table>
   <tr>
@@ -15,13 +15,13 @@ Hi, I'm Hassan. Mostly I take old code and move it onto something newer. Sometim
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/HassanNadeem1122/colossus"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/colossus-still.png"><img src="art/colossus.gif" alt="A newsletter going out to 299 people. The app restarts after 182, then the other 117 get it and nobody gets it twice." width="100%"></picture></a>
-      <p><a href="https://github.com/HassanNadeem1122/colossus"><b>colossus</b></a><br>A newsletter app, moved from Django 2.1 to 5.2. I restarted it partway through a newsletter and everyone still got it once.</p>
+      <p><a href="https://github.com/HassanNadeem1122/colossus"><b>colossus</b></a><br>A newsletter app, brought up to Django 5.2. I restarted it in the middle of a newsletter and everyone still got it once.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/HassanNadeem1122/fat-free-crm-fastapi"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/fat-free-crm-still.png"><img src="art/fat-free-crm.gif" alt="The tests at six commits. 43 of 44 fail at first. At the end 142 pass and none fail." width="100%"></picture></a>
-      <p><a href="https://github.com/HassanNadeem1122/fat-free-crm-fastapi"><b>fat-free-crm-fastapi</b></a><br>Part of a Rails CRM, in Python. 43 of my first 44 tests failed, so I went back and fixed it.</p>
+      <picture><source media="(prefers-reduced-motion: reduce)" srcset="art/scribe-still.png"><img src="art/scribe.gif" alt="A database saves 73 things, the power goes out, and all 73 are there when it comes back. That was done 10,000 times and nothing was lost." width="100%"></picture>
+      <p><b>scribe</b><br>A database I'm writing in Rust. I cut the power on it 10,000 times, on a virtual disk, and it kept everything it had saved. Not public yet.</p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/HassanNadeem1122/meshare"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/meshare-still.png"><img src="art/meshare.gif" alt="A file goes from you to a friend. You close the tab, and the friend passes it on to someone else." width="100%"></picture></a>
